@@ -1,0 +1,371 @@
+/* Color Palette */
+:root {
+    --sunny-yellow: #FFEB3B;
+    --sky-blue: #03A9F4;
+    --community-green: #4CAF50;
+    --energy-orange: #FF9800;
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--sunny-yellow);
+    color: var(--sky-blue);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* Top Bar */
+.top-bar {
+    background-color: var(--energy-orange);
+    color: white;
+    padding: 10px 0;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* Header */
+.header {
+    background-color: var(--sunny-yellow);
+    padding: 20px 0;
+}
+
+.header h1 {
+    color: var(--sky-blue);
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.sun-houses {
+    animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Hero Section */
+.hero {
+    padding: 60px 0;
+    background-color: var(--sunny-yellow);
+}
+
+.hero-title {
+    color: var(--sky-blue);
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    color: var(--sky-blue);
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Energy Dashboard */
+.energy-dashboard {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-title {
+    color: var(--sky-blue);
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.energy-flow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.energy-source,
+.energy-storage,
+.energy-sharing {
+    flex: 1;
+    min-width: 120px;
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+    border-radius: 10px;
+    border: 2px solid var(--community-green);
+}
+
+.source-icon,
+.storage-icon,
+.sharing-icon {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.source-label,
+.storage-label,
+.sharing-label {
+    font-size: 0.9rem;
+    color: var(--sky-blue);
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.source-value,
+.storage-value,
+.sharing-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--energy-orange);
+}
+
+.source-unit,
+.storage-unit,
+.sharing-unit {
+    font-size: 0.8rem;
+    color: var(--sky-blue);
+    opacity: 0.7;
+}
+
+.energy-arrow {
+    font-size: 2rem;
+    color: var(--community-green);
+    font-weight: bold;
+}
+
+.energy-stats {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(135deg, var(--community-green) 0%, #45a049 100%);
+    border-radius: 10px;
+    color: white;
+    min-width: 120px;
+}
+
+.stat-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+
+/* Features Section */
+.features {
+    padding: 60px 0;
+    background-color: var(--sunny-yellow);
+}
+
+.feature-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    color: var(--sky-blue);
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: var(--sky-blue);
+    opacity: 0.8;
+    line-height: 1.6;
+}
+
+/* Calculator Section */
+.calculator {
+    padding: 60px 0;
+    background-color: var(--sunny-yellow);
+}
+
+.section-title {
+    color: var(--sky-blue);
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.calculator-card {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.form-label {
+    color: var(--sky-blue);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    border: 2px solid var(--community-green);
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 1rem;
+    color: var(--sky-blue);
+}
+
+.form-control:focus {
+    border-color: var(--energy-orange);
+    box-shadow: 0 0 0 0.2rem rgba(255, 152, 0, 0.25);
+    outline: none;
+}
+
+.btn-calculate {
+    width: 100%;
+    background: linear-gradient(135deg, var(--energy-orange) 0%, #ff6f00 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-calculate:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 152, 0, 0.4);
+}
+
+.btn-calculate:active {
+    transform: translateY(0);
+}
+
+.results {
+    background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: white;
+    border-radius: 8px;
+    border-left: 4px solid var(--community-green);
+}
+
+.result-item.highlight {
+    background: linear-gradient(135deg, var(--community-green) 0%, #45a049 100%);
+    color: white;
+    border-left-color: var(--energy-orange);
+}
+
+.result-label {
+    font-weight: 600;
+    color: var(--sky-blue);
+}
+
+.result-item.highlight .result-label {
+    color: white;
+}
+
+.result-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--energy-orange);
+}
+
+.result-item.highlight .result-value {
+    color: white;
+}
+
+/* Bottom Bar */
+.bottom-bar {
+    background-color: var(--sky-blue);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+.bottom-bar .footer-link {
+    color: var(--sunny-yellow);
+    text-decoration: underline;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.bottom-bar .footer-link:hover {
+    color: var(--energy-orange);
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .energy-flow {
+        flex-direction: column;
+    }
+    
+    .energy-arrow {
+        transform: rotate(90deg);
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .calculator-card {
+        padding: 25px;
+    }
+}
+
